@@ -1,5 +1,3 @@
-## Integració de rvm amb Textmate ##
-
 Per defecte Textmate agafarà el ruby definit com a *default* en el rvm (o el de sistema).  
 Per tal de definir un ruby específic per projecte, i fins i tot per branca de git, cal crear un
 *wrapper* en la carpeta arrel del projecte de Textmate.
@@ -23,6 +21,6 @@ Ens podria interessar definir millor la llista de binaris perquè no crei tants 
 
 Si volguéssim definir aquest ruby com a binari per defecte en tot el Textmate, hauríem de definir una variable d'entorn (*Preferences... > Advanced > Shell Variables*) anomenada `TM_RUBY` amb el valor `/Users/Gerbert/.rvm/bin/textmate_ruby`.
 
-En canvi, si volem un ruby específic per al projecte actual, copiem el *wrapper* a la carpeta del projecte i definim la variable d'entorn de projecte `TM_RUBY` amb `./textmate_ruby`. Podem versionar aquest fitxer de manera que serà específic de la branca actual. Textmate no necessita reiniciar-se per agafar la nova configuració, igualment en cas de canvi de branca.
+En canvi, si volem un ruby específic per al projecte actual, copiem el *wrapper* a la carpeta del projecte i definim la variable d'entorn de projecte `TM_RUBY` amb la ruta absoluta al fitxer copiat. Podem versionar aquest fitxer de manera que serà específic de la branca actual. Textmate no necessita reiniciar-se per agafar la nova configuració, igualment en cas de canvi de branca.
 
 Amb això ja podrem executar codi ruby [^R]. Si a més definim la resta de variables per a els altres binaris (per a rubygems, `TM_GEM`), ja podrem fer servir els bundles que requereixen gem, rake, rspec, etc...
