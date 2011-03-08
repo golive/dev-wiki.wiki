@@ -171,7 +171,6 @@ Whenever a Cell's Format describes a Date or Time, Spreadsheet will give you
 the decoded Date or DateTime value. Should you need to access the underlying
 Float, you may do the following:
 
-```ruby
 row.at(3)
 ```
 
