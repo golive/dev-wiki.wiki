@@ -1,9 +1,8 @@
-**Make an existing git branch to track a remote branch?**
+**Make an existing git branch to track a remote branch**
 
     git branch --set-upstream foo upstream/foo
 
 ***
-
 **Recuperar un fitxer esborrat**
 
 Sabent la ruta del fitxer que volem recuperar, obtenim el commit on es va esborrar el fitxer:
@@ -17,3 +16,11 @@ Recuperem el fitxer
 En una sola comanda, si `$file=<file_path>`:
 
     git checkout $(git rev-list -n 1 HEAD -- "$file")^ -- "$file"
+
+***
+**Esborrar un fitxer permanentment del repositori**
+
+    git filter-branch --index-filter 'git rm --cached --ignore-unmatch filename' HEAD
+    git push origin master --force
+
+`HEAD` es pot substituir per un commit concret o un interval de commits (ex: `7b3072c..HEAD`)
