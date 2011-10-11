@@ -11,3 +11,9 @@ flag is used for the ":substitute" command to avoid an error for files where
 Si dóna l'error `E21: Cannot make changes, 'modifiable' is off`, cal fer abans:
 
     :set modifiable
+
+***
+
+### Combinacions de tecles interessants
+
+i `<CRL-P>`: enganxa la última paraula escrita (sense símbols de puntuació)
