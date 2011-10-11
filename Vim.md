@@ -16,4 +16,4 @@ Si dóna l'error `E21: Cannot make changes, 'modifiable' is off`, cal fer abans:
 
 ### Combinacions de tecles interessants
 
-i `<CRL-P>`: enganxa la última paraula escrita (sense símbols de puntuació)
+[i] `<CRL-P>`: enganxa la última paraula escrita (sense símbols de puntuació)
