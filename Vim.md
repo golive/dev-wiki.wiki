@@ -23,7 +23,7 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `'.` Go to line of previous edit
 * `I` Move to first-non blank caracter of the line and enter insert mode
 * `A` Move to the end of the line and enter insert mode
-* `D` Delete current line
+* `D` Delete from cursor to end of line
 * `J` Join lines with space
 * `gJ` Join lines without space
 * `ciw` or `bcw` Change word under the cursor and enter insert mode
