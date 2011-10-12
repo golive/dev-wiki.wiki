@@ -1,4 +1,4 @@
-### Replace text in multiple files
+## Replace text in multiple files
 Extracted from `argdo` documentation
 
     :args *.[ch]
@@ -12,8 +12,8 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 
     :set modifiable
 
-***
-### Useful commands by mode
+## Useful commands by mode
+
 #### Normal mode
 * `zt` Scroll to place current line near top of screen
 * `zz` Scroll to place current line near middle of screen
@@ -32,7 +32,9 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `CTRL-t` Insert one shift of indent in current line
 * `CTRL-a` Insert previously inserted text (not in current insert mode)
 * `0CTRL-d` Delete all indent in current line
-* `CTRL-P` Paste last written word
+* `CTRL-p` Paste last written word
+* `CTRL-y` Insert the character above the cursor
+* `CTRL-e` Insert the character below the cursor
 
 #### Visual mode
 * `CTRL-g` Toggle between select and visual mode (to replace selection with text)
