@@ -2,7 +2,7 @@
 Extracted from `argdo` documentation
 ```vim
 :args *.[ch]
-:argdo %s/my_foo/My_Foo/ge | update
+:argdo %s/\\<my_foo\\>/My_Foo/ge | update
 ```
 
 This changes the word "my_foo" to "My_Foo" in all *.c and *.h files.  The "e"
