@@ -47,5 +47,5 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `U` Make the selected text all uppercase
 
 #### Command mode
-`:e!` Restore original file
-`,wq` Write buffer and close (without closing the window)
+* `:e!` Restore original file
+* `,wq` Write buffer and close (without closing the window)
