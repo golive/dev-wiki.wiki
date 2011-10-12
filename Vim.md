@@ -1,16 +1,18 @@
 ## Replace text in multiple files
 Extracted from `argdo` documentation
-
-    :args *.[ch]
-    :argdo %s/\<my_foo\>/My_Foo/ge | update
+```vim
+:args *.[ch]
+:argdo %s/my_foo/My_Foo/ge | update
+```
 
 This changes the word "my_foo" to "My_Foo" in all *.c and *.h files.  The "e"
 flag is used for the ":substitute" command to avoid an error for files where
 "my_foo" isn't used.  ":update" writes the file only if changes were made.
 
 If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
-
-    :set modifiable
+```vim
+:set modifiable
+```
 
 ## Useful commands by mode
 
