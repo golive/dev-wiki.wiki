@@ -1,5 +1,5 @@
-### Substituir text en múltiples fitxers
-Extret de la documentació de `argdo`
+### Replace text in multiple files
+Extracted from `argdo` documentation
 
     :args *.[ch]
     :argdo %s/\<my_foo\>/My_Foo/ge | update
@@ -8,12 +8,36 @@ This changes the word "my_foo" to "My_Foo" in all *.c and *.h files.  The "e"
 flag is used for the ":substitute" command to avoid an error for files where
 "my_foo" isn't used.  ":update" writes the file only if changes were made.
 
-Si dóna l'error `E21: Cannot make changes, 'modifiable' is off`, cal fer abans:
+If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 
     :set modifiable
 
 ***
+### Useful commands by mode
+#### Normal mode
+* `zt` Scroll to place current line near top of screen
+* `zz` Scroll to place current line near middle of screen
+* `zb` Scroll to place current line near bottom of screen
+* `'.` Go to line of previous edit
+* `I` Move to first-non blank caracter of the line and enter insert mode
+* `A` Move to the end of the line and enter insert mode
+* `D` Delete current line
+* `J` Join lines with space
+* `gJ` Join lines without space
+* `ciw` or `bcw` Change word under the cursor and enter insert mode
 
-### Combinacions de tecles interessants
+#### Insert mode
 
-[i] `<CRL-P>`: enganxa la última paraula escrita (sense símbols de puntuació)
+* `CTRL-d` Delete one shift of indent in current line
+* `CTRL-t` Insert one shift of indent in current line
+* `CTRL-a` Insert previously inserted text (not in current insert mode)
+* `0CTRL-d` Delete all indent in current line
+* `CTRL-P` Paste last written word
+
+#### Visual mode
+* `CTRL-g` Toggle between select and visual mode (to replace selection with text)
+* `gv` Toggle between current and previous selection
+* `o` Jump to the other end of a visual selection
+* `R` Delete selected lines and enter insert mode
+* `u` Make the selected text all lowercase
+* `U` Make the selected text all uppercase
