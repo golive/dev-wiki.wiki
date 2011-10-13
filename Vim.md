@@ -45,6 +45,8 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `R` Delete selected lines and enter insert mode
 * `u` Make the selected text all lowercase
 * `U` Make the selected text all uppercase
+* `vii` Select inside block or method
+* `vai` Select block or method
 
 #### Command mode
 * `:e!` Restore original file
