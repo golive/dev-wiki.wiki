@@ -27,6 +27,8 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `J` Join lines with space
 * `gJ` Join lines without space
 * `ciw` or `bcw` Change word under the cursor and enter insert mode
+* `[m`/`]m` Search backward/forward for the start of a method
+* `[M`/`]M` Search backward/forward for the end of a method
 
 #### Insert mode
 
