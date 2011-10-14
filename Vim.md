@@ -54,3 +54,4 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 #### Command mode
 * `:e!` Restore original file
 * `CTRL-R"` Paste yanked text into command line
+* `:Git add %` Adds current file to git repository
