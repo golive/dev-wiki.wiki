@@ -30,6 +30,7 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `[m` / `]m` Search backward/forward for the start of a method
 * `[M` / `]M` Search backward/forward for the end of a method
 * `,wq` Write buffer and close (without closing the window)
+* `q/` or `q:` Opens the command line window with the history of searches or commands
 
 #### Insert mode
 
@@ -53,4 +54,5 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 
 #### Command mode
 * `:e!` Restore original file
-* `CTRL-R"` Paste yanked text into command line
+* `CTRL-r"` Paste yanked text into command line
+* `CTRL-f` Opens the command line window with the history of commands
