@@ -29,3 +29,8 @@ En una sola comanda, si `$file=<file_path>`:
 **Show git branches by date**
 
     for k in `git branch|sed s/^..//`;do echo -e `git log -1 --pretty=format:"%Cgreen%ci %Cblue%cr%Creset" "$k"`\\t"$k";done|sort -r
+
+***
+** Show remote info and branches
+
+    git remote show origin
