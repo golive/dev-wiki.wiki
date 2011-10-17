@@ -24,3 +24,8 @@ En una sola comanda, si `$file=<file_path>`:
     git push origin master --force
 
 `HEAD` es pot substituir per un commit concret o un interval de commits (ex: `7b3072c..HEAD`)
+
+***
+**Show git branches by date**
+
+    for k in `git branch|perl -pe s/^..//`;do echo -e `git show --pretty=format:"%Cgreen%ci %Cblue%cr%Creset" $k|head -n 1`\\t$k;done|sort -r
