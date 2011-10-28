@@ -31,6 +31,7 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `[M` / `]M` Search backward/forward for the end of a method
 * `,wq` Write buffer and close (without closing the window)
 * `q/` or `q:` Opens the command line window with the history of searches or commands
+* `CTRL-]` Jumps to step definition from a cucumber feature 
 
 #### Insert mode
 
