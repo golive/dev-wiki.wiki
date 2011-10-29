@@ -66,5 +66,5 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * ',b` Beggining of a word backward
 * `,f{char}` Find {char} to the right
 
-### Cucumber
+#### Cucumber
 * `CTRL-]` Jumps to step definition from a cucumber feature 
