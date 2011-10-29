@@ -31,7 +31,7 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `[M` / `]M` Search backward/forward for the end of a method
 * `,wq` Write buffer and close (without closing the window)
 * `q/` or `q:` Opens the command line window with the history of searches or commands
-* `CTRL-]` Jumps to step definition from a cucumber feature 
+* `CTRL-w u` Merge current tab into previous buffer
 
 #### Insert mode
 
@@ -65,3 +65,6 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `,w` Beginning of a word forward
 * ',b` Beggining of a word backward
 * `,f{char}` Find {char} to the right
+
+### Cucumber
+* `CTRL-]` Jumps to step definition from a cucumber feature 
