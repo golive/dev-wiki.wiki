@@ -57,3 +57,11 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `:e!` Restore original file
 * `CTRL-r"` Paste yanked text into command line
 * `CTRL-f` Opens the command line window with the history of commands
+
+
+## Useful commands of plugins
+
+#### EasyMotion
+* `,w` Beginning of a word forward
+* ',b` Beggining of a word backward
+* `,f{char}` Find {char} to the right
