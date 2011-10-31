@@ -67,4 +67,11 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `,f{char}` Find {char} to the right
 
 #### Cucumber
-* `CTRL-]` Jumps to step definition from a cucumber feature 
+* `CTRL-]` Jumps to step definition from a cucumber feature
+
+#### Slime
+Slime is a plugin to send input from Vim to a terminal. There is also a similar alternative called [Vicle](https://github.com/vim-scripts/Vicle).
+
+1. Open a `screen` from a terminal. Type `screen -S session_name` if you want to give specific name to the session.
+2. In Vim, press `CTRL-c CTRL-c` to link the buffer to the screen. It will prompt for session name, hit tab if you started an anonymous screen session.
+3. Type code in Vim. If you want to enable syntax highlight and it's an unsaved file, fire the command `:set filetype=ruby`. If you hit `CTRL-c CTRL-c`, the code in current paragraph (or current selection) will be sent to the screen session. Open there an _irb_, _pry_, _rails console_ or whatever.
