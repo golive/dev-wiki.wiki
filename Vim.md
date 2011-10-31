@@ -63,7 +63,7 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 
 #### EasyMotion
 * `,w` Beginning of a word forward
-* ',b` Beggining of a word backward
+* `,b` Beggining of a word backward
 * `,f{char}` Find {char} to the right
 
 #### Cucumber
