@@ -20,7 +20,6 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `zt` Scroll to place current line near top of screen
 * `zz` Scroll to place current line near middle of screen
 * `zb` Scroll to place current line near bottom of screen
-* `'.` Go to line of previous edit
 * `I` Move to first-non blank caracter of the line and enter insert mode
 * `A` Move to the end of the line and enter insert mode
 * `D` Delete from cursor to end of line
@@ -32,7 +31,8 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `,wq` Write buffer and close (without closing the window)
 * `q/` or `q:` Opens the command line window with the history of searches or commands
 * `CTRL-w u` Merge current tab into previous buffer
-
+* `CTRL-o` Move to the previous position after a jump
+* `'.` Go to line of previous edit
 #### Insert mode
 
 * `CTRL-d` Delete one shift of indent in current line
