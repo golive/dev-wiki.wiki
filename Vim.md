@@ -46,6 +46,7 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `CTRL-y` Insert the character above the cursor
 * `CTRL-e` Insert the character below the cursor
 * `CTRL-o` Accept one command for normal mode and return to insert mode
+* `CTRL-w` Delete until start of the word
 
 #### Visual mode
 * `CTRL-g` Toggle between select and visual mode (to replace selection with text)
