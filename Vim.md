@@ -33,6 +33,8 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `CTRL-w u` Merge current tab into previous buffer
 * `CTRL-o` Move to the previous position after a jump
 * `'.` Go to line of previous edit
+* `gi` Go to line of previous edit and enter insert mode
+
 #### Insert mode
 
 * `CTRL-d` Delete one shift of indent in current line
@@ -42,6 +44,7 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `CTRL-p` Paste last written word
 * `CTRL-y` Insert the character above the cursor
 * `CTRL-e` Insert the character below the cursor
+* `CTRL-o` Accept one command for normal mode and return to insert mode
 
 #### Visual mode
 * `CTRL-g` Toggle between select and visual mode (to replace selection with text)
