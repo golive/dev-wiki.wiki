@@ -34,6 +34,7 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `CTRL-o` Move to the previous position after a jump
 * `'.` Go to line of previous edit
 * `gi` Go to line of previous edit and enter insert mode
+* `"0p` Paste last yank (not delete)
 
 #### Insert mode
 
