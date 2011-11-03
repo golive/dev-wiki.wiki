@@ -11,5 +11,6 @@ Rails applications well designed and/or with good test suite.
 * [Fulcrum](https://github.com/malclocke/fulcrum)
 
 Not mantained:
+
 * [Unsoshi](https://github.com/insoshi/insoshi)
 * [Retrospectiva](https://github.com/dim/retrospectiva)
