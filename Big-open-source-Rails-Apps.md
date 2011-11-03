@@ -1,0 +1,15 @@
+Rails applications well designed and/or with good test suite.
+
+* [Spree](https://github.com/spree/spree)
+* [Teambox](https://github.com/teambox/teambox)
+* [BrowserCMS](https://github.com/browsermedia/browsercms)
+* [Canvas-lms](https://github.com/instructure/canvas-lms)
+* [Locomotive](https://github.com/locomotivecms/engine)
+* [Spot.us](https://github.com/spot-us/spot-us)
+* [Tracks](https://github.com/TracksApp/tracks)
+* [RailsCollab](https://github.com/jamesu/railscollab)
+* [Fulcrum](https://github.com/malclocke/fulcrum)
+
+Not mantained:
+* [Unsoshi](https://github.com/insoshi/insoshi)
+* [Retrospectiva](https://github.com/dim/retrospectiva)
