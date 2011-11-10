@@ -35,6 +35,7 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `'.` Go to line of previous edit
 * `gi` Go to line of previous edit and enter insert mode
 * `"0p` Paste last yank (not delete)
+* `zR` Expand all folds
 
 #### Insert mode
 
@@ -73,6 +74,9 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 
 #### Cucumber
 * `CTRL-]` Jumps to step definition from a cucumber feature
+
+#### Zen Coding
+* `CTRL-y,` Expand zen coding rule
 
 #### Slime
 Slime is a plugin to send input from Vim to a terminal. There is also a similar alternative called [Vicle](https://github.com/vim-scripts/Vicle).
