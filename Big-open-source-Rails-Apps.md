@@ -14,6 +14,7 @@ Rails applications well designed and/or with good test suite.
 * [FatFreeCRM](https://github.com/fatfreecrm/fat_free_crm)
 * [Gitorious](http://gitorious.org/gitorious)
 * [PortlandCrime](https://github.com/Caged/portlandcrime)
+* [Rubygems.org](https://github.com/rubygems/rubygems.org)
 
 Not mantained:
 
