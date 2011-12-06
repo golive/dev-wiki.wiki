@@ -16,6 +16,7 @@ Rails applications well designed and/or with good test suite.
 * [PortlandCrime](https://github.com/Caged/portlandcrime)
 * [Rubygems.org](https://github.com/rubygems/rubygems.org)
 * [Opencongress.org](https://github.com/opencongress/opencongress)
+* [Opengovernment.org](https://github.com/opengovernment/opengovernment)
 
 Not mantained:
 
