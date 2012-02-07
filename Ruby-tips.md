@@ -15,3 +15,4 @@ Get the filename, extension and dirname:
 File.basename("/home/gumby/work/ruby.rb") #=> "ruby.rb"
 File.extname("a/b/d/test.rb")             #=> ".rb"
 File.dirname("/home/gumby/work/ruby.rb")  #=> "/home/gumby/work"
+```
