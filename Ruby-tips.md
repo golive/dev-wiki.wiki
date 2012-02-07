@@ -1,4 +1,4 @@
-## Working with requires and files
+### Working with requires and files
 
 Require relative to current file path:
 ```ruby
