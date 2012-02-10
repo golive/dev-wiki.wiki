@@ -38,6 +38,7 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `zR` Expand all folds
 * `={motion}` Autoindent lines
 * `==` Autoindent current line
+* `zR` Unfold all
 
 #### Insert mode
 
