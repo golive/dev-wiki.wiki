@@ -35,10 +35,9 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 * `'.` Go to line of previous edit
 * `gi` Go to line of previous edit and enter insert mode
 * `"0p` Paste last yank (not delete)
-* `zR` Expand all folds
+* `zR` Expand all folds (Unfold all)
 * `={motion}` Autoindent lines
 * `==` Autoindent current line
-* `zR` Unfold all
 
 #### Insert mode
 
