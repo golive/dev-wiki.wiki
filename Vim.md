@@ -17,7 +17,7 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 ## Replace text in multiple files
 Append text to end of multiple lines:
 ```vim
-CTRL-v(up/down)$A
+CTRL-v(movement)$A
 ```
 
 ## Useful commands by mode
