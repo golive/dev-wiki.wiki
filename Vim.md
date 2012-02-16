@@ -18,7 +18,7 @@ If error `E21: Cannot make changes, 'modifiable' is off` is fired, you must do:
 Append text to end of multiple lines:
 ```vim
 CTRL-v(up/down)$A
-``
+```
 
 ## Useful commands by mode
 
