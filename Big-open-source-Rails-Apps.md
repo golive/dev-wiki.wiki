@@ -17,6 +17,7 @@ Rails applications well designed and/or with good test suite.
 * [Rubygems.org](https://github.com/rubygems/rubygems.org)
 * [Opencongress.org](https://github.com/opencongress/opencongress)
 * [Opengovernment.org](https://github.com/opengovernment/opengovernment)
+* [Snorby](https://github.com/Snorby/snorby)
 
 Not mantained:
 
