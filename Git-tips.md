@@ -25,6 +25,11 @@ En una sola comanda, si `$file=<file_path>`:
 
 `HEAD` es pot substituir per un commit concret o un interval de commits (ex: `7b3072c..HEAD`)
 
+**Esborrar una carpeta permanentment del repositori**
+
+    git filter-branch --index-filter 'git rm -rf --cached foldername' HEAD
+    git push origin master --force
+
 ***
 **Show git branches by date**
 
