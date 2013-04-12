@@ -25,4 +25,3 @@ Not mantained:
 
 * [Unsoshi](https://github.com/insoshi/insoshi)
 * [Retrospectiva](https://github.com/dim/retrospectiva)
-* [Mailr](https://github.com/lmanolov/mailr)
