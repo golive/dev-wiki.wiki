@@ -1,18 +1,4 @@
-Fer que quan el camp de cerca estigui buit, descartar les options en cache
+Coses a corregir
 
-```javascript
-    onSearchChange: function(value) {
-      var self = this;
-      var fn = self.settings.load;
-      if(value == "") {
-        self.clearOptions();
-        self.refreshOptions();
-      }
-      if (!fn) return;
-      if (self.loadedSearches.hasOwnProperty(value)) return;
-      self.loadedSearches[value] = true;
-      self.load(function(callback) {
-        fn.apply(self, [value, callback]);
-      });
-    },
-```
+* Quan fas focus sobre l'input per segona vegada, llista les opcions guardades. No ho hauria de fer
+* Quan esborres el contingut de l'input, hi ha un moment que mostra les opcions guardades. No ho hauria de fer.
