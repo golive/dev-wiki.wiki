@@ -6,3 +6,7 @@ Coses a corregir
 css:
 
 * Quan només permet seleccionar un item, que no sembli un desplegable
+
+- - -
+
+Posar a la funció custom `load` el codi `this.clearOptions();` si no es vol que es faci cache de les opcions recents.
