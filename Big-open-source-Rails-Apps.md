@@ -20,6 +20,7 @@ Rails applications well designed and/or with good test suite.
 * [Snorby](https://github.com/Snorby/snorby)
 * [Citizenry](https://github.com/reidab/citizenry)
 * [Calagator](https://github.com/calagator/calagator)
+* [Diaspora](https://github.com/diaspora/diaspora)
 
 Not mantained:
 
