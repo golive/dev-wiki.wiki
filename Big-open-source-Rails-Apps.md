@@ -7,7 +7,6 @@ Rails applications well designed and/or with good test suite.
 * [Locomotive](https://github.com/locomotivecms/engine)
 * [Spot.us](https://github.com/spot-us/spot-us)
 * [Tracks](https://github.com/TracksApp/tracks)
-* [RailsCollab](https://github.com/jamesu/railscollab)
 * [Fulcrum](https://github.com/malclocke/fulcrum)
 * [Skyline](https://github.com/digitpaint/skyline)
 * [Onebody](https://github.com/seven1m/onebody)
@@ -26,3 +25,5 @@ Not mantained:
 
 * [Unsoshi](https://github.com/insoshi/insoshi)
 * [Retrospectiva](https://github.com/dim/retrospectiva)
+* [RailsCollab](https://github.com/jamesu/railscollab)
+
