@@ -24,7 +24,7 @@ Rails applications well designed and/or with good test suite.
 
 Not mantained:
 
-* [Unsoshi](https://github.com/insoshi/insoshi)
-* [Retrospectiva](https://github.com/dim/retrospectiva)
 * [RailsCollab](https://github.com/jamesu/railscollab)
+* [Retrospectiva](https://github.com/dim/retrospectiva)
+* [Unsoshi](https://github.com/insoshi/insoshi)
 
