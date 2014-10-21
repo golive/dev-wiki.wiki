@@ -39,3 +39,8 @@ En una sola comanda, si `$file=<file_path>`:
 **Show remote info and branches**
 
     git remote show origin
+
+**
+**Veure els canvis d'un fixter en cada commit**
+
+    git log -p --no-merges <file-path>
