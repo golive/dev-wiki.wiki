@@ -9,7 +9,7 @@ Rails applications well designed and/or with good test suite.
 * [FatFreeCRM](https://github.com/fatfreecrm/fat_free_crm)
 * [Fulcrum](https://github.com/malclocke/fulcrum)
 * [Gitorious](http://gitorious.org/gitorious)
-* [GitLab] (https://gitlab.com/gitlab-org/gitlab-ce)
+* [GitLab](https://gitlab.com/gitlab-org/gitlab-ce)
 * [Locomotive](https://github.com/locomotivecms/engine)
 * [Mastodon](https://github.com/tootsuite/mastodon)
 * [Onebody](https://github.com/seven1m/onebody)
