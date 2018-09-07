@@ -24,10 +24,11 @@ Rails applications well designed and/or with good test suite.
 * [Spree](https://github.com/spree/spree)
 * [Teambox](https://github.com/teambox/teambox)
 * [Tracks](https://github.com/TracksApp/tracks)
+* [GiveMePOC](https://github.com/howtohireme/give-me-poc)
 
 Not mantained:
 
 * [RailsCollab](https://github.com/jamesu/railscollab)
 * [Retrospectiva](https://github.com/dim/retrospectiva)
 * [Unsoshi](https://github.com/insoshi/insoshi)
-
+* [SmartVPN](https://github.com/Mehonoshin/smartvpn-billing)
